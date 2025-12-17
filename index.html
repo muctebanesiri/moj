@@ -1,0 +1,2923 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <title>آژانس فریلنسینگ موج</title>
+    
+    <!-- Persian Fonts - Optimized for Instant Loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <style>
+        /* Preload critical font */
+        @font-face {
+            font-family: 'Vazirmatn Fallback';
+            font-style: normal;
+            font-weight: 400;
+            src: local('Arial');
+            font-display: swap;
+        }
+        
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        :root {
+            --primary: #FFD700;
+            --primary-dark: #D4AF37;
+            --secondary: #00D4FF;
+            --accent: #FF4081;
+            --whatsapp: #25D366;
+            --whatsapp-dark: #128C7E;
+            --dark: #0A0A0F;
+            --darker: #050508;
+            --gray: #2A2A35;
+            --light: #E5E5E5;
+            --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            --gradient-secondary: linear-gradient(135deg, var(--secondary) 0%, #0099CC 100%);
+            --gradient-whatsapp: linear-gradient(135deg, var(--whatsapp) 0%, var(--whatsapp-dark) 100%);
+            --gradient-dark: linear-gradient(135deg, #0A0A0F 0%, #1A1A24 100%);
+            --gradient-accent: linear-gradient(135deg, var(--accent) 0%, #C2185B 100%);
+            --shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+            --shadow-hover: 0 25px 80px rgba(0, 0, 0, 0.5);
+            --radius: 20px;
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            --border-gold: 1px solid rgba(212, 175, 55, 0.3);
+            --safe-area-inset-top: env(safe-area-inset-top);
+            --safe-area-inset-bottom: env(safe-area-inset-bottom);
+            --safe-area-inset-left: env(safe-area-inset-left);
+            --safe-area-inset-right: env(safe-area-inset-right);
+        }
+
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+            -moz-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: 'Vazirmatn', 'Vazirmatn Fallback', sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.8;
+            direction: rtl;
+            overflow-x: hidden;
+            font-weight: 400;
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(0, 212, 255, 0.03) 0%, transparent 50%);
+            min-height: 100vh;
+            min-height: -webkit-fill-available;
+            padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Vazirmatn', 'Vazirmatn Fallback', sans-serif;
+            font-weight: 800;
+            line-height: 1.2;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 clamp(16px, 4vw, 40px);
+        }
+
+        section {
+            padding: clamp(60px, 10vw, 120px) 0;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: clamp(40px, 6vw, 80px);
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: clamp(10px, 2vw, 20px);
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            right: 50%;
+            transform: translateX(50%);
+            width: clamp(60px, 15vw, 100px);
+            height: 4px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            max-width: min(700px, 90vw);
+            margin: clamp(15px, 3vw, 30px) auto 0;
+            line-height: 1.8;
+        }
+
+        .highlight {
+            position: relative;
+            display: inline-block;
+            color: var(--primary);
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: clamp(14px, 3vw, 18px) clamp(25px, 5vw, 40px);
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: clamp(0.9rem, 2vw, 1.1rem);
+            text-decoration: none;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-family: 'Vazirmatn', 'Vazirmatn Fallback', sans-serif;
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 0.5px;
+            width: auto;
+            min-height: 44px;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.1) 50%, transparent 70%);
+            transform: translateX(-100%);
+            transition: transform 0.6s ease;
+        }
+
+        .btn:hover::before {
+            transform: translateX(100%);
+        }
+
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: #000;
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(255, 215, 0, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--light);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-whatsapp {
+            background: var(--gradient-whatsapp);
+            color: #fff;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
+            border: 2px solid var(--whatsapp);
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(37, 211, 102, 0.4);
+        }
+
+        /* WhatsApp Quick Button */
+        .whatsapp-quick {
+            position: fixed;
+            bottom: clamp(20px, 4vw, 40px);
+            right: clamp(20px, 4vw, 40px);
+            width: clamp(60px, 10vw, 80px);
+            height: clamp(60px, 10vw, 80px);
+            background: var(--gradient-whatsapp);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: clamp(1.8rem, 3vw, 2.2rem);
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            transition: var(--transition);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            animation: pulse-whatsapp 2s infinite;
+        }
+
+        @keyframes pulse-whatsapp {
+            0% {
+                box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 10px 40px rgba(37, 211, 102, 0.6);
+            }
+            100% {
+                box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            }
+        }
+
+        .whatsapp-quick:hover {
+            transform: scale(1.1) rotate(10deg);
+            animation: none;
+        }
+
+        /* Header - Ultra Premium */
+        header {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            z-index: 10000;
+            background: rgba(10, 10, 15, 0.95);
+            backdrop-filter: blur(20px);
+            padding: clamp(15px, 2vw, 25px) 0;
+            border-bottom: var(--border-gold);
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            padding: clamp(12px, 1.5vw, 20px) 0;
+            background: rgba(10, 10, 15, 0.98);
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: clamp(10px, 2vw, 20px);
+        }
+
+        .logo {
+            font-family: 'Vazirmatn', 'Vazirmatn Fallback', sans-serif;
+            font-weight: 900;
+            font-size: clamp(1.4rem, 3vw, 1.8rem);
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: clamp(8px, 1.5vw, 15px);
+            position: relative;
+            padding: clamp(8px, 1.5vw, 10px) clamp(12px, 2vw, 20px);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .logo::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(212, 175, 55, 0.05);
+            border-radius: 12px;
+            border: var(--border-gold);
+            z-index: -1;
+            transition: var(--transition);
+        }
+
+        .logo:hover::before {
+            background: rgba(212, 175, 55, 0.1);
+            transform: scale(1.05);
+        }
+
+        .logo i {
+            font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: clamp(15px, 3vw, 50px);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 600;
+            font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+            transition: var(--transition);
+            position: relative;
+            padding: 8px 0;
+            white-space: nowrap;
+        }
+
+        nav a::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-primary);
+            transition: width 0.4s ease;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        nav a:hover::before {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: clamp(1.4rem, 3vw, 1.8rem);
+            color: var(--light);
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 8px;
+            border: var(--border-gold);
+            background: rgba(212, 175, 55, 0.1);
+            min-width: 44px;
+            min-height: 44px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Hero Section - Ultra Premium */
+        .hero {
+            padding-top: clamp(150px, 25vh, 200px);
+            padding-bottom: clamp(100px, 15vh, 150px);
+            position: relative;
+            overflow: hidden;
+            min-height: 100vh;
+            min-height: -webkit-fill-available;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(0, 212, 255, 0.1) 0%, transparent 50%);
+            z-index: -2;
+        }
+
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: clamp(40px, 8vw, 80px);
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        @media (min-width: 768px) {
+            .hero-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2rem, 6vw, 4rem);
+            margin-bottom: clamp(20px, 3vw, 30px);
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.1;
+        }
+
+        .hero-content p {
+            font-size: clamp(1rem, 2vw, 1.3rem);
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: clamp(30px, 5vw, 50px);
+            line-height: 1.8;
+            max-width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            .hero-content p {
+                max-width: 600px;
+            }
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: clamp(15px, 2.5vw, 25px);
+            margin-bottom: clamp(40px, 6vw, 60px);
+            width: 100%;
+        }
+
+        @media (min-width: 480px) {
+            .hero-buttons {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+        }
+
+        .hero-buttons .btn {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        @media (max-width: 479px) {
+            .hero-buttons .btn {
+                width: 100%;
+                max-width: 300px;
+                margin: 0 auto;
+            }
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: clamp(20px, 4vw, 50px);
+            padding: clamp(20px, 3vw, 30px);
+            background: rgba(42, 42, 53, 0.5);
+            border-radius: var(--radius);
+            border: var(--border-gold);
+            backdrop-filter: blur(10px);
+            max-width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            .hero-stats {
+                max-width: 600px;
+            }
+        }
+
+        .stat-item {
+            text-align: center;
+            flex: 1;
+        }
+
+        .stat-item h3 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 5px;
+            font-weight: 900;
+        }
+
+        .stat-item p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: clamp(0.8rem, 1.5vw, 1rem);
+            font-weight: 500;
+        }
+
+        .hero-image {
+            position: relative;
+            perspective: 1000px;
+            order: -1;
+        }
+
+        @media (min-width: 768px) {
+            .hero-image {
+                order: 2;
+            }
+        }
+
+        .hero-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-primary);
+            border-radius: var(--radius);
+            opacity: 0.2;
+            filter: blur(30px);
+            z-index: -1;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+            transition: var(--transition);
+            border: var(--border-gold);
+            aspect-ratio: 16/9;
+            object-fit: cover;
+        }
+
+        @media (min-width: 768px) {
+            .hero-image img {
+                transform: perspective(1000px) rotateY(-15deg) rotateX(5deg);
+            }
+        }
+
+        .hero-image img:hover {
+            transform: perspective(1000px) rotateY(-5deg) rotateX(0deg);
+        }
+
+        /* Services - Ultra Premium */
+        .services {
+            background: var(--darker);
+            position: relative;
+        }
+
+        .services::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+            gap: clamp(20px, 4vw, 40px);
+        }
+
+        .service-card {
+            background: rgba(42, 42, 53, 0.3);
+            border-radius: var(--radius);
+            padding: clamp(30px, 5vw, 50px) clamp(20px, 4vw, 40px);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: var(--border-gold);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 215, 0, 0.05) 50%, transparent 70%);
+            transform: translateX(-100%);
+            transition: transform 0.8s ease;
+        }
+
+        .service-card:hover::before {
+            transform: translateX(100%);
+        }
+
+        .service-card:hover {
+            transform: translateY(-20px) scale(1.02);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary);
+        }
+
+        .service-icon {
+            width: clamp(70px, 10vw, 100px);
+            height: clamp(70px, 10vw, 100px);
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: clamp(15px, 3vw, 25px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto clamp(20px, 3vw, 30px);
+            font-size: clamp(1.8rem, 3vw, 2.5rem);
+            color: var(--primary);
+            border: var(--border-gold);
+            transition: var(--transition);
+            flex-shrink: 0;
+        }
+
+        .service-card:hover .service-icon {
+            background: var(--gradient-primary);
+            color: #000;
+            transform: rotate(10deg) scale(1.1);
+        }
+
+        .service-card h3 {
+            font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+            margin-bottom: clamp(15px, 2vw, 20px);
+            text-align: center;
+            color: var(--light);
+        }
+
+        .service-card p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: clamp(20px, 3vw, 30px);
+            text-align: center;
+            line-height: 1.8;
+            flex-grow: 1;
+        }
+
+        .service-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: var(--transition);
+            font-size: clamp(1rem, 1.5vw, 1.1rem);
+            margin-top: auto;
+        }
+
+        .service-link:hover {
+            gap: 15px;
+            color: var(--secondary);
+        }
+
+        /* Portfolio - Ultra Premium - MOBILE OPTIMIZED */
+        .portfolio {
+            background: var(--dark);
+            position: relative;
+        }
+
+        .portfolio-filter {
+            display: flex;
+            justify-content: center;
+            gap: clamp(10px, 2vw, 20px);
+            margin-bottom: clamp(40px, 6vw, 60px);
+            flex-wrap: wrap;
+            padding: 0 10px;
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-filter {
+                justify-content: flex-start;
+                overflow-x: auto;
+                flex-wrap: nowrap;
+                padding-bottom: 15px;
+                margin-left: -15px;
+                margin-right: -15px;
+                padding-left: 15px;
+                padding-right: 15px;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+            }
+            
+            .portfolio-filter::-webkit-scrollbar {
+                display: none;
+            }
+        }
+
+        .filter-btn {
+            background: rgba(42, 42, 53, 0.5);
+            border: var(--border-gold);
+            color: rgba(255, 255, 255, 0.8);
+            padding: clamp(10px, 2vw, 12px) clamp(15px, 3vw, 30px);
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            backdrop-filter: blur(10px);
+            font-size: clamp(0.85rem, 1.5vw, 1rem);
+            min-height: 44px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        @media (max-width: 768px) {
+            .filter-btn {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+                min-height: 40px;
+                touch-action: manipulation;
+            }
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--gradient-primary);
+            color: #000;
+            border-color: transparent;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .filter-btn.active, .filter-btn:active {
+                transform: scale(0.98);
+                transition: transform 0.1s;
+            }
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr));
+            gap: clamp(20px, 4vw, 40px);
+        }
+
+        @media (min-width: 1400px) {
+            .portfolio-grid {
+                grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            }
+        }
+
+        .portfolio-item {
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            background: rgba(42, 42, 53, 0.3);
+            border: var(--border-gold);
+            touch-action: manipulation;
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-item {
+                margin: 0 5px;
+                border-radius: 15px;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            
+            .portfolio-item:active {
+                transform: scale(0.98);
+            }
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-20px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary);
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-item:hover {
+                transform: translateY(-10px);
+            }
+        }
+
+        .portfolio-img {
+            height: clamp(200px, 40vw, 300px);
+            overflow: hidden;
+            position: relative;
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-img {
+                height: 220px;
+            }
+        }
+
+        .portfolio-img::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.8));
+            z-index: 1;
+        }
+
+        .portfolio-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .portfolio-item:hover .portfolio-img img {
+            transform: scale(1.1);
+        }
+
+        .portfolio-content {
+            padding: clamp(20px, 3vw, 35px);
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-content {
+                padding: 20px 15px;
+            }
+        }
+
+        .portfolio-content h3 {
+            font-size: clamp(1.2rem, 2vw, 1.6rem);
+            margin-bottom: clamp(10px, 1.5vw, 15px);
+            color: var(--light);
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-content h3 {
+                font-size: 1.2rem;
+                line-height: 1.4;
+                margin-bottom: 10px;
+            }
+        }
+
+        .portfolio-content p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: clamp(15px, 2vw, 20px);
+            line-height: 1.8;
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-content p {
+                font-size: 0.9rem;
+                line-height: 1.6;
+                margin-bottom: 15px;
+            }
+        }
+
+        .portfolio-tag {
+            display: inline-block;
+            background: var(--gradient-primary);
+            color: #000;
+            padding: clamp(6px, 1vw, 8px) clamp(12px, 2vw, 20px);
+            border-radius: 50px;
+            font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+            font-weight: 800;
+            margin-bottom: 5px;
+            margin-left: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-tag {
+                padding: 5px 12px;
+                font-size: 0.75rem;
+                margin-bottom: 8px;
+            }
+        }
+
+        /* About - Ultra Premium */
+        .about {
+            background: var(--darker);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255, 215, 0, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(0, 212, 255, 0.05) 0%, transparent 40%);
+        }
+
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: clamp(40px, 8vw, 80px);
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        @media (min-width: 992px) {
+            .about-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .about-content h2 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: clamp(20px, 3vw, 30px);
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .about-content p {
+            margin-bottom: clamp(25px, 4vw, 40px);
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.9;
+            font-size: clamp(1rem, 1.5vw, 1.1rem);
+        }
+
+        .features {
+            margin-top: clamp(30px, 5vw, 50px);
+        }
+
+        .feature-item {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: clamp(15px, 2.5vw, 25px);
+            margin-bottom: clamp(20px, 3vw, 35px);
+            padding: clamp(15px, 3vw, 25px);
+            background: rgba(42, 42, 53, 0.3);
+            border-radius: var(--radius);
+            border: var(--border-gold);
+            transition: var(--transition);
+        }
+
+        @media (min-width: 576px) {
+            .feature-item {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+        }
+
+        .feature-item:hover {
+            background: rgba(42, 42, 53, 0.5);
+            transform: translateX(-10px);
+            border-color: var(--primary);
+        }
+
+        .feature-icon {
+            width: clamp(50px, 8vw, 70px);
+            height: clamp(50px, 8vw, 70px);
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: clamp(15px, 3vw, 20px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+            color: var(--primary);
+            border: var(--border-gold);
+            flex-shrink: 0;
+        }
+
+        .feature-text h4 {
+            font-size: clamp(1.1rem, 2vw, 1.4rem);
+            margin-bottom: clamp(8px, 1.5vw, 12px);
+            color: var(--light);
+        }
+
+        .feature-text p {
+            margin-bottom: 0;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: clamp(0.9rem, 1.5vw, 1rem);
+        }
+
+        .about-image {
+            position: relative;
+            perspective: 1000px;
+            order: -1;
+        }
+
+        @media (min-width: 992px) {
+            .about-image {
+                order: 2;
+            }
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-secondary);
+            border-radius: var(--radius);
+            opacity: 0.2;
+            filter: blur(30px);
+            z-index: -1;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: var(--border-gold);
+            transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+            transition: var(--transition);
+            aspect-ratio: 16/9;
+            object-fit: cover;
+        }
+
+        @media (min-width: 992px) {
+            .about-image img {
+                transform: perspective(1000px) rotateY(15deg) rotateX(5deg);
+            }
+        }
+
+        .about-image:hover img {
+            transform: perspective(1000px) rotateY(5deg) rotateX(0deg);
+        }
+
+        /* Team - Ultra Premium */
+        .team {
+            background: var(--dark);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+            gap: clamp(20px, 4vw, 40px);
+        }
+
+        .team-member {
+            background: rgba(42, 42, 53, 0.3);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: var(--border-gold);
+            position: relative;
+        }
+
+        .team-member:hover {
+            transform: translateY(-20px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary);
+        }
+
+        .member-img {
+            height: clamp(250px, 50vw, 350px);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .member-img::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent 60%, rgba(0, 0, 0, 0.8));
+            z-index: 1;
+        }
+
+        .member-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .team-member:hover .member-img img {
+            transform: scale(1.1);
+        }
+
+        .member-info {
+            padding: clamp(20px, 3vw, 35px);
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .member-info h3 {
+            font-size: clamp(1.2rem, 2vw, 1.6rem);
+            margin-bottom: 8px;
+            color: var(--light);
+        }
+
+        .member-info p {
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: clamp(15px, 3vw, 25px);
+            font-size: clamp(1rem, 1.5vw, 1.1rem);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: clamp(10px, 2vw, 20px);
+        }
+
+        .social-links a {
+            width: clamp(40px, 8vw, 50px);
+            height: clamp(40px, 8vw, 50px);
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--light);
+            text-decoration: none;
+            transition: var(--transition);
+            border: var(--border-gold);
+            font-size: clamp(0.9rem, 1.5vw, 1rem);
+        }
+
+        .social-links a:hover {
+            background: var(--gradient-primary);
+            color: #000;
+            transform: translateY(-5px);
+        }
+
+        /* Contact - Ultra Premium */
+        .contact {
+            background: var(--darker);
+            position: relative;
+        }
+
+        .contact::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--secondary), transparent);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: clamp(40px, 8vw, 80px);
+        }
+
+        @media (min-width: 992px) {
+            .contact-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .contact-info h3 {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            margin-bottom: clamp(20px, 3vw, 30px);
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .contact-info p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: clamp(25px, 4vw, 40px);
+            font-size: clamp(1rem, 1.8vw, 1.2rem);
+            line-height: 1.8;
+        }
+
+        .contact-details {
+            margin-bottom: clamp(30px, 5vw, 50px);
+        }
+
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: clamp(15px, 2.5vw, 25px);
+            margin-bottom: clamp(20px, 3vw, 35px);
+            padding: clamp(15px, 3vw, 25px);
+            background: rgba(42, 42, 53, 0.3);
+            border-radius: var(--radius);
+            border: var(--border-gold);
+            transition: var(--transition);
+        }
+
+        @media (min-width: 576px) {
+            .contact-item {
+                flex-direction: row;
+                align-items: center;
+            }
+        }
+
+        .contact-item:hover {
+            background: rgba(42, 42, 53, 0.5);
+            transform: translateX(-10px);
+            border-color: var(--primary);
+        }
+
+        .contact-icon {
+            width: clamp(50px, 8vw, 70px);
+            height: clamp(50px, 8vw, 70px);
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: clamp(15px, 3vw, 20px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+            border: var(--border-gold);
+            flex-shrink: 0;
+        }
+
+        .contact-form {
+            background: rgba(42, 42, 53, 0.3);
+            border-radius: var(--radius);
+            padding: clamp(30px, 5vw, 50px) clamp(20px, 4vw, 40px);
+            box-shadow: var(--shadow);
+            border: var(--border-gold);
+            backdrop-filter: blur(10px);
+        }
+
+        .form-group {
+            margin-bottom: clamp(20px, 3vw, 30px);
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: clamp(8px, 1.5vw, 12px);
+            font-weight: 700;
+            color: var(--light);
+            font-size: clamp(1rem, 1.5vw, 1.1rem);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: clamp(14px, 3vw, 18px) clamp(15px, 3vw, 25px);
+            background: rgba(255, 255, 255, 0.05);
+            border: var(--border-gold);
+            border-radius: 12px;
+            font-family: 'Vazirmatn', 'Vazirmatn Fallback', sans-serif;
+            font-size: clamp(0.9rem, 1.5vw, 1rem);
+            transition: var(--transition);
+            color: var(--light);
+            min-height: 44px;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        textarea.form-control {
+            min-height: clamp(120px, 25vw, 180px);
+            resize: vertical;
+        }
+
+        /* Footer - Ultra Premium */
+        footer {
+            background: #050508;
+            color: white;
+            padding: clamp(60px, 10vw, 100px) 0 clamp(30px, 5vw, 40px);
+            position: relative;
+            border-top: var(--border-gold);
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: clamp(30px, 5vw, 50px);
+            margin-bottom: clamp(40px, 6vw, 70px);
+        }
+
+        @media (min-width: 576px) {
+            .footer-container {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            }
+        }
+
+        .footer-col h3 {
+            font-size: clamp(1.2rem, 2vw, 1.5rem);
+            margin-bottom: clamp(20px, 3vw, 30px);
+            color: var(--light);
+            position: relative;
+            padding-bottom: clamp(10px, 2vw, 15px);
+        }
+
+        .footer-col h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--gradient-primary);
+        }
+
+        .footer-about p {
+            opacity: 0.8;
+            margin-bottom: clamp(20px, 3vw, 30px);
+            line-height: 1.9;
+            font-size: clamp(1rem, 1.5vw, 1.1rem);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: clamp(12px, 2vw, 20px);
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: clamp(10px, 1.5vw, 15px);
+            font-size: clamp(1rem, 1.5vw, 1.1rem);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            transform: translateX(-10px);
+        }
+
+        .footer-links a i {
+            font-size: 0.9rem;
+            color: var(--primary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: clamp(25px, 4vw, 40px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: clamp(0.9rem, 1.5vw, 1rem);
+        }
+
+        /* Back to Top - Ultra Premium */
+        .back-to-top {
+            position: fixed;
+            bottom: clamp(20px, 4vw, 40px);
+            left: clamp(20px, 4vw, 40px);
+            width: clamp(45px, 8vw, 60px);
+            height: clamp(45px, 8vw, 60px);
+            background: var(--gradient-primary);
+            color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: clamp(1.1rem, 2vw, 1.5rem);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            border: 2px solid rgba(212, 175, 55, 0.5);
+        }
+
+        .back-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-10px) rotate(360deg);
+            box-shadow: 0 20px 40px rgba(255, 215, 0, 0.4);
+        }
+
+        /* =============================================== */
+        /* MOBILE-SPECIFIC OPTIMIZATIONS (768px and below) */
+        /* =============================================== */
+        
+        @media (max-width: 768px) {
+            /* General Mobile Optimizations */
+            body {
+                font-size: 15px;
+                line-height: 1.7;
+            }
+            
+            /* Improved Header for Mobile */
+            header {
+                padding: 12px 0;
+            }
+            
+            .header-container {
+                padding: 0 15px;
+            }
+            
+            .logo {
+                font-size: 1.2rem;
+                padding: 8px 12px;
+                max-width: 70%;
+            }
+            
+            .logo i {
+                font-size: 1.3rem;
+            }
+            
+            /* Enhanced Mobile Menu */
+            .mobile-menu-btn {
+                display: flex;
+                font-size: 1.5rem;
+                padding: 8px;
+                min-width: 40px;
+                min-height: 40px;
+            }
+            
+            nav {
+                position: fixed;
+                top: 80px;
+                right: -100%;
+                width: 85%;
+                height: calc(100vh - 80px);
+                background: rgba(10, 10, 15, 0.98);
+                backdrop-filter: blur(30px);
+                transition: right 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+                padding: 40px 20px;
+                z-index: 9999;
+                border-left: var(--border-gold);
+                border-top: var(--border-gold);
+                overflow-y: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+            
+            nav.active {
+                right: 0;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 25px;
+                width: 100%;
+            }
+            
+            nav a {
+                font-size: 1.2rem;
+                padding: 12px 0;
+                display: block;
+                width: 100%;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            
+            nav a:last-child {
+                border-bottom: none;
+            }
+            
+            nav a::before {
+                display: none;
+            }
+            
+            /* Improved Hero Section for Mobile */
+            .hero {
+                padding-top: 140px;
+                padding-bottom: 80px;
+                min-height: auto;
+            }
+            
+            .hero-content h1 {
+                font-size: 2rem;
+                line-height: 1.3;
+                margin-bottom: 20px;
+            }
+            
+            .hero-content p {
+                font-size: 1.1rem;
+                line-height: 1.7;
+                margin-bottom: 35px;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                gap: 15px;
+                margin-bottom: 40px;
+            }
+            
+            .hero-buttons .btn {
+                width: 100%;
+                max-width: 100%;
+                padding: 16px 30px;
+                font-size: 1rem;
+            }
+            
+            .hero-stats {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 15px;
+                padding: 20px;
+                margin-top: 20px;
+            }
+            
+            .stat-item h3 {
+                font-size: 1.8rem;
+            }
+            
+            .stat-item p {
+                font-size: 0.85rem;
+            }
+            
+            .hero-image {
+                margin-top: 30px;
+            }
+            
+            .hero-image img {
+                aspect-ratio: 16/10;
+            }
+            
+            /* Enhanced Section Titles for Mobile */
+            section {
+                padding: 70px 0;
+            }
+            
+            .section-title {
+                margin-bottom: 50px;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+                margin-bottom: 15px;
+            }
+            
+            .section-title p {
+                font-size: 1rem;
+                margin-top: 20px;
+                padding: 0 10px;
+            }
+            
+            /* Improved Services Cards for Mobile */
+            .services-grid {
+                gap: 25px;
+            }
+            
+            .service-card {
+                padding: 30px 20px;
+                border-radius: 15px;
+            }
+            
+            .service-icon {
+                width: 70px;
+                height: 70px;
+                margin-bottom: 20px;
+            }
+            
+            .service-card h3 {
+                font-size: 1.3rem;
+                margin-bottom: 15px;
+            }
+            
+            .service-card p {
+                font-size: 0.95rem;
+                line-height: 1.7;
+                margin-bottom: 20px;
+            }
+            
+            /* Enhanced Portfolio for Mobile */
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            /* Better About Section on Mobile */
+            .about-content h2 {
+                font-size: 1.8rem;
+            }
+            
+            .about-content p {
+                font-size: 1rem;
+                line-height: 1.8;
+            }
+            
+            .features {
+                margin-top: 35px;
+            }
+            
+            .feature-item {
+                padding: 20px;
+                margin-bottom: 20px;
+                border-radius: 15px;
+            }
+            
+            .feature-icon {
+                width: 55px;
+                height: 55px;
+                font-size: 1.3rem;
+            }
+            
+            .feature-text h4 {
+                font-size: 1.1rem;
+            }
+            
+            .feature-text p {
+                font-size: 0.9rem;
+            }
+            
+            /* Improved Team Section */
+            .team-grid {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 25px;
+            }
+            
+            .member-img {
+                height: 280px;
+            }
+            
+            .member-info {
+                padding: 25px 20px;
+            }
+            
+            .member-info h3 {
+                font-size: 1.3rem;
+            }
+            
+            .member-info p {
+                font-size: 1rem;
+            }
+            
+            .social-links a {
+                width: 40px;
+                height: 40px;
+                font-size: 0.9rem;
+            }
+            
+            /* Enhanced Contact Form for Mobile */
+            .contact-container {
+                gap: 40px;
+            }
+            
+            .contact-info h3 {
+                font-size: 1.6rem;
+            }
+            
+            .contact-info p {
+                font-size: 1rem;
+            }
+            
+            .contact-item {
+                padding: 20px;
+                margin-bottom: 20px;
+            }
+            
+            .contact-icon {
+                width: 55px;
+                height: 55px;
+                font-size: 1.3rem;
+            }
+            
+            .contact-form {
+                padding: 30px 20px;
+                border-radius: 15px;
+            }
+            
+            .form-control {
+                padding: 14px 18px;
+                font-size: 1rem;
+            }
+            
+            textarea.form-control {
+                min-height: 150px;
+            }
+            
+            /* Better Footer on Mobile */
+            footer {
+                padding: 50px 0 30px;
+            }
+            
+            .footer-container {
+                gap: 35px;
+                margin-bottom: 50px;
+            }
+            
+            .footer-col {
+                text-align: center;
+            }
+            
+            .footer-col h3::after {
+                right: 50%;
+                transform: translateX(50%);
+            }
+            
+            .footer-links {
+                text-align: center;
+            }
+            
+            .footer-links li {
+                text-align: center;
+            }
+            
+            .footer-links a {
+                justify-content: center;
+            }
+            
+            .social-links[style*="flex-start"] {
+                justify-content: center !important;
+            }
+            
+            /* Improved Back to Top Button */
+            .back-to-top {
+                bottom: 15px;
+                left: 15px;
+                width: 45px;
+                height: 45px;
+                font-size: 1.2rem;
+            }
+            
+            /* WhatsApp Quick Button for Mobile */
+            .whatsapp-quick {
+                bottom: 80px;
+                right: 15px;
+                width: 60px;
+                height: 60px;
+                font-size: 1.8rem;
+            }
+            
+            /* Mobile-Specific Touch Improvements */
+            .btn, .filter-btn, .service-link, .social-links a, nav a {
+                cursor: pointer;
+                -webkit-user-select: none;
+                user-select: none;
+            }
+            
+            /* Prevent text selection on tap */
+            .btn:active, .filter-btn:active {
+                transform: scale(0.98);
+            }
+            
+            /* Reduce animations for better mobile performance */
+            .service-card:hover, 
+            .portfolio-item:hover, 
+            .team-member:hover,
+            .feature-item:hover,
+            .contact-item:hover {
+                transform: translateY(-10px);
+            }
+            
+            /* Improved image loading */
+            img {
+                max-width: 100%;
+                height: auto;
+                display: block;
+            }
+        }
+        
+        /* ================================================ */
+        /* SMALL MOBILE OPTIMIZATIONS (480px and below) */
+        /* ================================================ */
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .hero-content h1 {
+                font-size: 1.7rem;
+            }
+            
+            .hero-content p {
+                font-size: 1rem;
+            }
+            
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .stat-item h3 {
+                font-size: 2rem;
+            }
+            
+            .logo {
+                font-size: 1.1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.6rem;
+            }
+            
+            .service-card {
+                padding: 25px 15px;
+            }
+            
+            .service-card h3 {
+                font-size: 1.2rem;
+            }
+            
+            .portfolio-content h3 {
+                font-size: 1.2rem;
+            }
+            
+            .contact-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-icon {
+                align-self: center;
+            }
+            
+            /* Fix for very small screens */
+            .hero-buttons .btn {
+                padding: 14px 25px;
+            }
+            
+            /* WhatsApp Quick Button */
+            .whatsapp-quick {
+                bottom: 70px;
+                right: 10px;
+                width: 55px;
+                height: 55px;
+                font-size: 1.6rem;
+            }
+        }
+        
+        /* ================================================ */
+        /* EXTREME SMALL MOBILE (320px and below) */
+        /* ================================================ */
+        
+        @media (max-width: 320px) {
+            .container {
+                padding: 0 10px;
+            }
+            
+            .logo {
+                font-size: 1rem;
+                padding: 6px 10px;
+            }
+            
+            .hero {
+                padding-top: 130px;
+            }
+            
+            .hero-content h1 {
+                font-size: 1.5rem;
+            }
+            
+            .hero-content p {
+                font-size: 0.95rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.4rem;
+            }
+            
+            .btn {
+                padding: 12px 20px;
+                font-size: 0.9rem;
+            }
+            
+            nav {
+                width: 90%;
+            }
+            
+            .service-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+            }
+            
+            .portfolio-img {
+                height: 180px;
+            }
+            
+            .member-img {
+                height: 240px;
+            }
+            
+            .social-links a {
+                width: 35px;
+                height: 35px;
+                font-size: 0.8rem;
+            }
+            
+            .whatsapp-quick {
+                bottom: 65px;
+                right: 8px;
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+            }
+        }
+        
+        /* ================================================ */
+        /* LANDSCAPE MOBILE OPTIMIZATIONS */
+        /* ================================================ */
+        
+        @media (max-height: 600px) and (orientation: landscape) {
+            .hero {
+                min-height: auto;
+                padding-top: 120px;
+                padding-bottom: 70px;
+            }
+            
+            .hero-content h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero-content p {
+                font-size: 1rem;
+                margin-bottom: 25px;
+            }
+            
+            .hero-buttons {
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 10px;
+                margin-bottom: 25px;
+            }
+            
+            .hero-buttons .btn {
+                min-width: auto;
+                padding: 12px 20px;
+            }
+            
+            .hero-stats {
+                padding: 15px;
+                gap: 15px;
+            }
+            
+            .stat-item h3 {
+                font-size: 1.5rem;
+            }
+            
+            .stat-item p {
+                font-size: 0.8rem;
+            }
+            
+            nav {
+                height: calc(100vh - 80px);
+                overflow-y: auto;
+            }
+            
+            .mobile-menu-btn {
+                font-size: 1.3rem;
+                padding: 6px;
+            }
+            
+            .whatsapp-quick {
+                bottom: 60px;
+                right: 15px;
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+            }
+        }
+        
+        /* ================================================ */
+        /* TABLET OPTIMIZATIONS (768px to 1024px) */
+        /* ================================================ */
+        
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .container {
+                padding: 0 30px;
+            }
+            
+            .hero-container {
+                gap: 60px;
+            }
+            
+            .about-container {
+                gap: 60px;
+            }
+            
+            .contact-container {
+                gap: 60px;
+            }
+            
+            .portfolio-grid {
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            }
+            
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+            
+            .hero-content p {
+                font-size: 1.2rem;
+            }
+        }
+        
+        /* ================================================ */
+        /* HIGH DPI SCREENS */
+        /* ================================================ */
+        
+        @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+            body {
+                -webkit-font-smoothing: antialiased;
+                -moz-osx-font-smoothing: grayscale;
+            }
+        }
+        
+        /* ================================================ */
+        /* PRINT STYLES */
+        /* ================================================ */
+        
+        @media print {
+            .back-to-top,
+            .whatsapp-quick,
+            .mobile-menu-btn,
+            .btn:hover,
+            .service-card:hover,
+            .portfolio-item:hover,
+            .team-member:hover,
+            .feature-item:hover,
+            .contact-item:hover {
+                display: none !important;
+            }
+            
+            body {
+                background: white !important;
+                color: black !important;
+            }
+            
+            .container {
+                max-width: 100% !important;
+            }
+            
+            a {
+                color: black !important;
+                text-decoration: underline !important;
+            }
+        }
+        
+        /* ================================================ */
+        /* CUSTOM SCROLLBAR */
+        /* ================================================ */
+        
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: var(--darker);
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: var(--gradient-primary);
+            border-radius: 4px;
+            border: 2px solid var(--darker);
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary);
+        }
+        
+        /* ================================================ */
+        /* TOUCH DEVICE OPTIMIZATION */
+        /* ================================================ */
+        
+        @media (hover: none) and (pointer: coarse) {
+            .service-card:hover,
+            .portfolio-item:hover,
+            .team-member:hover,
+            .feature-item:hover,
+            .contact-item:hover {
+                transform: none;
+            }
+            
+            .service-card:active,
+            .portfolio-item:active,
+            .team-member:active,
+            .feature-item:active,
+            .contact-item:active {
+                transform: translateY(-5px);
+            }
+            
+            .btn:hover {
+                transform: none;
+            }
+            
+            .btn:active {
+                transform: scale(0.98);
+            }
+            
+            /* Improve touch scrolling */
+            .container, nav {
+                -webkit-overflow-scrolling: touch;
+            }
+        }
+        
+        /* ================================================ */
+        /* REDUCED MOTION */
+        /* ================================================ */
+        
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+            
+            .whatsapp-quick {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- WhatsApp Quick Contact -->
+    <a href="https://wa.me/989390247578?text=سلام%20من%20از%20سایت%20آژانس%20فریلنسینگ%20موج%20دیدم%20و%20میخواهم%20در%20مورد%20خدمات%20مشاوره%20بگیرم" 
+       class="whatsapp-quick" 
+       target="_blank" 
+       title="مشاوره رایگان در واتساپ">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-water"></i>
+                آژانس فریلنسینگ موج
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="navbar">
+                <ul>
+                    <li><a href="#home">خانه</a></li>
+                    <li><a href="#services">خدمات</a></li>
+                    <li><a href="#portfolio">نمونه کارها</a></li>
+                    <li><a href="#about">درباره ما</a></li>
+                    <li><a href="#contact">تماس</a></li>
+                </ul>
+            </nav>
+            
+            <a href="#contact" class="btn btn-primary" style="display: none;">شروع پروژه</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="animate__animated animate__fadeInUp">با موج تا اوج</h1>
+                <p class="animate__animated animate__fadeInUp animate__delay-1s">آزانس فریلنسینگ موج با ترکیب هنر، خلاقیت و تکنولوژی، کسب‌وکارها را به اوج می‌رساند. موجی از ایده‌های نو برای رشد تصاعدی کسب‌وکار شما.</p>
+                
+                <div class="hero-buttons animate__animated animate__fadeInUp animate__delay-2s">
+                    <a href="#portfolio" class="btn btn-primary">نمونه کارها</a>
+                    <a href="https://wa.me/989390247578?text=سلام%20من%20از%20سایت%20آژانس%20فریلنسینگ%20موج%20دیدم%20و%20میخواهم%20در%20مورد%20خدمات%20مشاوره%20رایگان%20بگیرم" 
+                       class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp" style="margin-left: 10px;"></i>
+                        مشاوره رایگان در واتساپ
+                    </a>
+                </div>
+                
+                <div class="hero-stats animate__animated animate__fadeInUp animate__delay-3s">
+                    <div class="stat-item">
+                        <h3>۱۵۰+</h3>
+                        <p>پروژه موفق</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>۵۰+</h3>
+                        <p>مشتری راضی</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>۴.۵</h3>
+                        <p>امتیاز از ۵</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image animate__animated animate__fadeInRight">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="موج" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>خدمات تخصصی ما</h2>
+                <p>با مجموعه کامل خدمات طراحی و مدیریت دیجیتال، کسب‌وکار خود را به سطح جهانی برسانید</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Web Design -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>طراحی وب‌سایت</h3>
+                    <p>طراحی وب‌سایت‌های مدرن، واکنش‌گرا و کاربرپسند با تمرکز بر تجربه کاربری و برای کسب‌وکارهای مختلف</p>
+                    <a href="#contact" class="service-link">
+                        مشاهده نمونه‌ها
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+
+                </div>
+                
+                <!-- Font Design -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-font"></i>
+                    </div>
+                    <h3>طراحی فونت</h3>
+                    <p>طراحی فونت‌های اختصاصی فارسی و لاتین با رعایت اصول تایپوگرافی برای برندسازی منحصربه‌فرد</p>
+                    <a href="#contact" class="service-link">
+                        مشاهده نمونه‌ها
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                
+                <!-- Industrial Design (Shoe Upper Design) -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shoe-prints"></i>
+                    </div>
+                    <h3>طراحی رویه</h3>
+                    <p>طراحی رویه کفش‌های ورزشی</p>
+                    <a href="#contact" class="service-link">
+                        مشاهده نمونه‌ها
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                
+                <!-- YouTube Management -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3>مدیریت کانال یوتیوب</h3>
+                    <p>مدیریت کامل کانال یوتیوب شامل استراتژی محتوا، برنامه‌ریزی، آنالیز و بهینه‌سازی برای رشد پایدار</p>
+                    <a href="#contact" class="service-link">
+                        مشاهده نمونه‌ها
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                
+                <!-- Thumbnail Design -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>طراحی تامبنیل</h3>
+                    <p>طراحی تامبنیلهای جذاب و کلیک‌خوری که نرخ کلیک و تعامل را افزایش می‌دهند</p>
+                    <a href="#contact" class="service-link">
+                        مشاهده نمونه‌ها
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                
+                <!-- Brand and Poster Design -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>طراحی برند و پوستر</h3>
+                    <p>طراحی هویت بصری کامل برند و پوسترهای تبلیغاتی خلاقانه برای رویدادها و کمپین‌های مختلف</p>
+                    <a href="#contact" class="service-link">
+                        مشاهده نمونه‌ها
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                
+                <!-- Podcast Edit -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-podcast"></i>
+                    </div>
+                    <h3>ویرایش پادکست</h3>
+                    <p>ویرایش حرفه‌ای پادکست شامل حذف نویز، اصلاح صدا، اضافه کردن موسیقی و افکت با کیفیت استودیویی</p>
+                    <a href="#contact" class="service-link">
+                        مشاهده نمونه‌ها
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                
+                <!-- Podcast Distribution -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-broadcast-tower"></i>
+                    </div>
+                    <h3>توزیع پادکست</h3>
+                    <p>توزیع پادکست در پلتفرم‌های مختلف مانند Spotify, Apple Podcasts, Google Podcasts و مدیریت انتشار</p>
+                    <a href="#contact" class="service-link">
+                        مشاهده نمونه‌ها
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>گالری آثار ما</h2>
+                <p>نمونه‌هایی از پروژه‌های خلاقانه و موفق که با دقت و هنر اجرا کرده‌ایم</p>
+            </div>
+            
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">همه آثار</button>
+                <button class="filter-btn" data-filter="web">وب‌سایت</button>
+                <button class="filter-btn" data-filter="font">فونت</button>
+                <button class="filter-btn" data-filter="industrial">طراحی رویه</button>
+                <button class="filter-btn" data-filter="youtube">یوتیوب</button>
+                <button class="filter-btn" data-filter="branding">برندینگ</button>
+                <button class="filter-btn" data-filter="podcast">پادکست</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Web Design Project -->
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1474&q=80" alt="وبسایت طراحی" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>وبسایت استودیو طراحی موج</h3>
+                        <p>طراحی و توسعه وبسایت مدرن با قابلیت‌های پیشرفته نمایش نمونه کارها و سیستم مدیریت محتوا</p>
+                        <span class="portfolio-tag">وب‌سایت</span>
+                    </div>
+                </div>
+                
+                <!-- Font Design Project -->
+                <div class="portfolio-item" data-category="font">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="طراحی فونت" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>فونت وحید</h3>
+                        <p>طراحی فونت فارسی/عربی سنتی با قابلیت استفاده در تمام پلتفرم‌های دیجیتال و چاپی</p>
+                        <span class="portfolio-tag">فونت</span>
+                    </div>
+                </div>
+                
+                <!-- Industrial Design Project -->
+                <div class="portfolio-item" data-category="industrial">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1412&q=80" alt="طراحی رویه کفش" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>طراحی رویه کفش ورزشی</h3>
+                        <p>طراحی رویه کفش ورزشی با تمرکز بر زیبایی</p>
+                        <span class="portfolio-tag">طراحی رویه</span>
+                    </div>
+                </div>
+                
+                <!-- YouTube Thumbnail Project 
+                <div class="portfolio-item" data-category="youtube">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="طراحی تامبنیل" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>طراحی تامبنیل برای کانال آموزشی</h3>
+                        <p>طراحی مجموعه تامبنیلهای جذاب برای کانال آموزشی با افزایش ۳۰۰ درصدی نرخ کلیک</p>
+                        <span class="portfolio-tag">یوتیوب</span>
+                        <span class="portfolio-tag" style="margin-right: 10px; background: var(--gradient-secondary);">تامبنیل</span>
+                    </div>
+                </div>
+                
+                <!-- Brand Design Project 
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1634942537034-2531766767d1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1528&q=80" alt="طراحی برند" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>برندینگ کافی‌شاپ لوکس موج</h3>
+                        <p>طراحی هویت بصری کامل شامل لوگو، کارت ویزیت، منو و فضای داخلی برای یک کافی‌شاپ مدرن</p>
+                        <span class="portfolio-tag">برندینگ</span>
+                        <span class="portfolio-tag" style="margin-right: 10px; background: var(--gradient-secondary);">پوستر</span>
+                    </div>
+                </div>
+                
+                <!-- Podcast Project -->
+                <div class="portfolio-item" data-category="podcast">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="پادکست" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>ویرایش و توزیع پادکست پیشیک‌یولو</h3>
+                        <p>ویرایش حرفه‌ای و توزیع پادکست در ۱۵ پلتفرم مختلف</p>
+                        <span class="portfolio-tag">پادکست</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-content">
+                <h2>درباره آژانس فریلنسینگ موج</h2>
+                <p>موج با بیش از ۵ سال تجربه در زمینه طراحی و توسعه دیجیتال، همراهی مطمئن برای کسب‌وکارهایی است که به دنبال تعالی و تحول دیجیتال هستند. ما باور داریم که هر برند سزاوار بهترین حضور آنلاین است.</p>
+                <p>نام "موج" نماد حرکت، پویایی و تحول است. ما به دنبال ایجاد موجی از تغییر در فضای دیجیتال هستیم که کسب‌وکارها را به جلو می‌برد و آنها را به اوج می‌رساند.</p>
+                
+                <div class="features">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h4>کیفیت استثنایی</h4>
+                            <p>تضمین کیفیت فوق‌العاده در تمامی مراحل طراحی و توسعه پروژه با دقت به جزییات</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h4>پشتیبانی دائمی</h4>
+                            <p>پشتیبانی ۲۴/۷ حتی پس از اتمام پروژه با تیم اختصاصی برای هر مشتری</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h4>راه‌حل‌های نوآورانه</h4>
+                            <p>ارائه راهکارهای خلاقانه و متناسب با نیازهای منحصر به فرد هر کسب‌وکار</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="display: flex; gap: 15px; margin-top: 30px; flex-wrap: wrap;">
+                    <a href="#contact" class="btn btn-primary">شروع همکاری</a>
+                    <a href="https://wa.me/989390247578?text=سلام%20در%20مورد%20همکاری%20با%20آژانس%20فریلنسینگ%20موج%20سوال%20دارم" 
+                       class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp" style="margin-left: 10px;"></i>
+                        مشاوره رایگان
+                    </a>
+                </div>
+            </div>
+            
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="درباره موج" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h3>آماده شروع پروژه لوکس خود هستید؟</h3>
+                <p>با ما در ارتباط باشید تا درباره پروژه شما صحبت کنیم و بهترین راه‌حل را با کیفیت استثنایی ارائه دهیم.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon" style="background: rgba(37, 211, 102, 0.1);">
+                            <i class="fab fa-whatsapp" style="color: var(--whatsapp);"></i>
+                        </div>
+                        <div>
+                            <h4>واتساپ</h4>
+                            <p>برای مشاوره سریع و رایگان از طریق واتساپ با ما در تماس باشید</p>
+                            <a href="https://wa.me/989390247578" 
+                               class="btn btn-whatsapp" 
+                               style="margin-top: 10px; padding: 10px 20px; font-size: 0.9rem;" 
+                               target="_blank">
+                                <i class="fab fa-whatsapp" style="margin-left: 8px;"></i>
+                                مشاوره رایگان
+                            </a>
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+                
+                <div style="margin-top: 40px;">
+                    <h4 style="margin-bottom: 20px; color: var(--light);">شبکه‌های اجتماعی ما</h4>
+                    <div class="social-links" style="justify-content: flex-start;">
+                        <a href="https://youtube.com/@muctebanesiri" target="_blank" title="کانال یوتیوب">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://instagram.com/muctebanesiri" target="_blank" title="صفحه اینستاگرام">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://twitter.com/muctebanesiri" target="_blank" title="صفحه توییتر">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://t.me/muctebanesiri" target="_blank" title="کانال تلگرام">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/muctebanesiri" target="_blank" title="صفحه لینکدین">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h3 style="margin-bottom: 30px; color: var(--light); text-align: center;">فرم همکاری</h3>
+                <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 30px; text-align: center;">اطلاعات خود را وارد کنید تا از طریق واتساپ با شما تماس بگیریم</p>
+                
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">نام و نام خانوادگی *</label>
+                        <input type="text" id="name" class="form-control" placeholder="نام کامل خود را وارد کنید" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">شماره موبایل (واتساپ) *</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="شماره موبایل خود را وارد کنید" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">نوع خدمت مورد نیاز</label>
+                        <select id="service" class="form-control">
+                            <option value="">انتخاب کنید</option>
+                            <option value="web">طراحی وب‌سایت</option>
+                            <option value="font">طراحی فونت</option>
+                            <option value="industrial">طراحی  رویه کفش</option>
+                            <option value="youtube">مدیریت کانال یوتیوب</option>
+                            <option value="thumbnail">طراحی تامبنیل</option>
+                            <option value="branding">طراحی برند و پوستر</option>
+                            <option value="podcast-edit">ویرایش پادکست</option>
+                            <option value="podcast-dist">توزیع پادکست</option>
+                            <option value="multiple">چند خدمت ترکیبی</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">توضیحات پروژه *</label>
+                        <textarea id="message" class="form-control" placeholder="در مورد پروژه خود توضیح دهید..." rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-whatsapp" id="submitBtn" style="width: 100%; padding: clamp(16px, 3vw, 20px); font-size: clamp(1rem, 2vw, 1.2rem);">
+                        <i class="fab fa-whatsapp" style="margin-left: 10px;"></i>
+                        ارسال از طریق واتساپ
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-col footer-about">
+                <h3>آژانس فریلنسینگ موج</h3>
+                <p>ما با ترکیب هنر، خلاقیت و تکنولوژی، کسب‌وکارها را به اوج می‌رسانیم. موجی از ایده‌های نو برای رشد تصاعدی کسب‌وکار شما.</p>
+                <div class="social-links" style="justify-content: flex-start; margin-top: 30px;">
+                    <a href="https://youtube.com/muctebanesiri" target="_blank" title="کانال یوتیوب">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="https://instagram.com/muctebanesiri" target="_blank" title="صفحه اینستاگرام">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://twitter.com/muctebanesiri" target="_blank" title="صفحه توییتر">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://t.me/muctebanesiri" target="_blank" title="کانال تلگرام">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/muctebanesiri" target="_blank" title="صفحه لینکدین">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>دسترسی سریع</h3>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fas fa-chevron-left"></i> صفحه اصلی</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-left"></i> خدمات ما</a></li>
+                    <li><a href="#portfolio"><i class="fas fa-chevron-left"></i> نمونه کارها</a></li>
+                    <li><a href="#about"><i class="fas fa-chevron-left"></i> درباره ما</a></li>
+                    <li><a href="#contact"><i class="fas fa-chevron-left"></i> تماس با ما</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>خدمات تخصصی</h3>
+                <ul class="footer-links">
+                    <li><a href="#services"><i class="fas fa-chevron-left"></i> طراحی وب‌سایت</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-left"></i> طراحی فونت</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-left"></i> طراحی رویه</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-left"></i> مدیریت یوتیوب</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-left"></i> طراحی تامبنیل</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-left"></i> طراحی برند و پوستر</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-left"></i> ویرایش پادکست</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-left"></i> توزیع پادکست</a></li>
+                </ul>
+            </div>
+            
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© کلیه حقوق برای آژانس فریلنسینگ موج محفوظ است.  طراحی شده توسط <a href="https://youtube.com/@muctebanesiri" target="_blank" style="color: var(--primary); text-decoration: none;">موج</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('navbar').classList.toggle('active');
+            this.innerHTML = document.getElementById('navbar').classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+            // Prevent body scroll when menu is open
+            document.body.style.overflow = document.getElementById('navbar').classList.contains('active') 
+                ? 'hidden' 
+                : '';
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#navbar a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('navbar').classList.remove('active');
+                document.getElementById('mobileMenuBtn').innerHTML = '<i class="fas fa-bars"></i>';
+                document.body.style.overflow = '';
+            });
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const navbar = document.getElementById('navbar');
+            const menuBtn = document.getElementById('mobileMenuBtn');
+            
+            if (navbar.classList.contains('active') && 
+                !navbar.contains(event.target) && 
+                !menuBtn.contains(event.target)) {
+                navbar.classList.remove('active');
+                menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                document.body.style.overflow = '';
+            }
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            const backToTop = document.getElementById('backToTop');
+            
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+                backToTop.classList.add('active');
+            } else {
+                header.classList.remove('scrolled');
+                backToTop.classList.remove('active');
+            }
+        });
+
+        // Portfolio filtering
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filterValue = this.getAttribute('data-filter');
+                
+                portfolioItems.forEach(item => {
+                    const categories = item.getAttribute('data-category').split(' ');
+                    
+                    if (filterValue === 'all' || categories.includes(filterValue)) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'translateY(0)';
+                        }, 100);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'translateY(20px)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if(this.getAttribute('href') === '#') return;
+                
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    // Close mobile menu if open
+                    if (document.getElementById('navbar').classList.contains('active')) {
+                        document.getElementById('navbar').classList.remove('active');
+                        document.getElementById('mobileMenuBtn').innerHTML = '<i class="fas fa-bars"></i>';
+                        document.body.style.overflow = '';
+                    }
+                    
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // WhatsApp form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+            
+            // Format the message for WhatsApp
+            const serviceText = service ? `سرویس درخواستی: ${document.getElementById('service').options[document.getElementById('service').selectedIndex].text}` : 'سرویس درخواستی: مشخص نشده';
+            
+            const whatsappMessage = 
+`سلام، من ${name} هستم.
+
+${serviceText}
+شماره موبایل: ${phone}
+
+توضیحات پروژه:
+${message}
+
+این پیام از طریق سایت آژانس فریلنسینگ موج ارسال شده است.`;
+
+            // Encode the message for URL
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            
+            // Replace with your actual WhatsApp number (remove + and any spaces)
+            const whatsappNumber = "989390247578"; // Replace with your actual number
+            
+            // Create WhatsApp URL
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+            
+            // Open WhatsApp in a new tab
+            window.open(whatsappURL, '_blank');
+            
+            // Reset form
+            this.reset();
+            
+            // Show success message
+            const submitBtn = document.getElementById('submitBtn');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-check"></i> در حال انتقال به واتساپ...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }, 3000);
+        });
+
+        // Animate elements on scroll
+        const animateOnScroll = function() {
+            const elements = document.querySelectorAll('.service-card, .portfolio-item, .team-member, .feature-item, .contact-item');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.2;
+                
+                if (elementPosition < screenPosition) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        };
+
+        // Set initial state for animated elements
+        document.querySelectorAll('.service-card, .portfolio-item, .team-member, .feature-item, .contact-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(40px)';
+            el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+        });
+
+        // Run animation on scroll
+        window.addEventListener('scroll', animateOnScroll);
+        
+        // Run once on page load
+        setTimeout(animateOnScroll, 100);
+
+        // Add parallax effect to hero background
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const heroBg = document.querySelector('.hero-bg');
+            if(heroBg) {
+                heroBg.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+
+        // Handle window resize
+        let resizeTimer;
+        window.addEventListener('resize', function() {
+            document.body.classList.add('resizing');
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(() => {
+                document.body.classList.remove('resizing');
+            }, 250);
+        });
+
+        // Handle touch events for mobile
+        document.addEventListener('touchstart', function() {}, {passive: true});
+
+        // Prevent zoom on double tap (mobile)
+        let lastTouchEnd = 0;
+        document.addEventListener('touchend', function(event) {
+            const now = Date.now();
+            if (now - lastTouchEnd <= 300) {
+                event.preventDefault();
+            }
+            lastTouchEnd = now;
+        }, false);
+
+        // Improved mobile menu for very small screens
+        function checkScreenSize() {
+            if (window.innerWidth <= 768) {
+                document.getElementById('mobileMenuBtn').style.display = 'flex';
+                document.querySelector('header .btn-primary').style.display = 'none';
+            } else {
+                document.getElementById('mobileMenuBtn').style.display = 'none';
+                document.getElementById('navbar').classList.remove('active');
+                document.getElementById('mobileMenuBtn').innerHTML = '<i class="fas fa-bars"></i>';
+                document.querySelector('header .btn-primary').style.display = 'inline-flex';
+                document.body.style.overflow = '';
+            }
+        }
+
+        checkScreenSize();
+        window.addEventListener('resize', checkScreenSize);
+        
+        // Add touch feedback for mobile buttons
+        document.querySelectorAll('.btn, .filter-btn, .service-link').forEach(button => {
+            button.addEventListener('touchstart', function() {
+                this.classList.add('touch-active');
+            });
+            
+            button.addEventListener('touchend', function() {
+                this.classList.remove('touch-active');
+            });
+        });
+        
+        // Prevent pull-to-refresh on mobile
+        document.body.addEventListener('touchmove', function(e) {
+            if (e.target.closest('.container') || e.target.closest('nav')) {
+                e.preventDefault();
+            }
+        }, { passive: false });
+        
+        // Optimize images for mobile
+        function optimizeImagesForMobile() {
+            const images = document.querySelectorAll('img');
+            images.forEach(img => {
+                if (window.innerWidth <= 768) {
+                    img.loading = 'lazy';
+                }
+            });
+        }
+        
+        optimizeImagesForMobile();
+        
+        // Initialize page with no loading delay
+        document.body.style.opacity = '1';
+    </script>
+</body>
+</html>
